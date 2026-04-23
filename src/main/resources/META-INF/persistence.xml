@@ -5,8 +5,8 @@
              version="3.0">
     <persistence-unit name="objectspace" transaction-type="RESOURCE_LOCAL">
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
-        <class>com.j2eeKit.springHibernate.Course</class>
-        <class>com.j2eeKit.springHibernate.RestrictedParty</class>
+        <class>com.objectspace.springHibernate.Course</class>
+        <class>com.objectspace.springHibernate.RestrictedParty</class>
         <properties>
             <property name="jakarta.persistence.jdbc.driver" value="org.h2.Driver"/>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:h2:mem:objectspace"/>

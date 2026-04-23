@@ -1,0 +1,12 @@
+- name: Alice Chen
+  desk: RATES
+  region: AMERICAS
+  hireDate: 2019-03-14
+- name: Bruno Costa
+  desk: CREDIT
+  region: EMEA
+  hireDate: 2016-11-02
+- name: Priya Nair
+  desk: FX
+  region: APAC
+  hireDate: 2021-07-20

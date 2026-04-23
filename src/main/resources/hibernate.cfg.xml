@@ -33,8 +33,8 @@
     <property name="jdbc.batch_size">0</property>
     
     <!-- List all the annotated classes we're using -->
-    <mapping class="com.j2eeKit.springHibernate.Course"/>
-    <mapping class="com.j2eeKit.springHibernate.RestrictedParty"/>
+    <mapping class="com.objectspace.springHibernate.Course"/>
+    <mapping class="com.objectspace.springHibernate.RestrictedParty"/>
         
   </session-factory>
 </hibernate-configuration>

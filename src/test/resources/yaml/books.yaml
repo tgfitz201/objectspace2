@@ -1,0 +1,12 @@
+- name: RATES-USD
+  currency: USD
+  desk: RATES
+  openDate: 2018-01-02
+- name: CREDIT-EUR
+  currency: EUR
+  desk: CREDIT
+  openDate: 2015-06-15
+- name: FX-ASIA
+  currency: JPY
+  desk: FX
+  openDate: 2020-03-10

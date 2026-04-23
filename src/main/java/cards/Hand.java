@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 
-import com.j2eeKit.beans.SerializableBean;
+import com.objectspace.beans.SerializableBean;
 
 public class Hand extends SerializableBean {
 

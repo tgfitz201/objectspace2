@@ -2,7 +2,7 @@ package cards;
 
 import java.util.ArrayList;
 
-import com.j2eeKit.beans.SerializableBean;
+import com.objectspace.beans.SerializableBean;
 
 class Card extends SerializableBean {
 

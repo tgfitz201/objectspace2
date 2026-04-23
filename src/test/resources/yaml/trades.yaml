@@ -1,0 +1,32 @@
+# 30 trades distributed across 3 traders × 3 books.
+# trader/book values reference the "name" key of traders.yaml / books.yaml.
+- { tradeId: T-0001, trader: Alice Chen,  book: RATES-USD,  instrument: US10Y,        quantity: 1000, price: 101.50, side: BUY,  tradeDate: 2026-01-05 }
+- { tradeId: T-0002, trader: Alice Chen,  book: RATES-USD,  instrument: US2Y,         quantity:  500, price: 100.12, side: SELL, tradeDate: 2026-01-06 }
+- { tradeId: T-0003, trader: Alice Chen,  book: RATES-USD,  instrument: US30Y,        quantity:  200, price:  98.75, side: BUY,  tradeDate: 2026-01-07 }
+- { tradeId: T-0004, trader: Alice Chen,  book: CREDIT-EUR, instrument: XS-CORP-A,    quantity:  150, price:  99.20, side: BUY,  tradeDate: 2026-01-08 }
+- { tradeId: T-0005, trader: Alice Chen,  book: FX-ASIA,    instrument: USDJPY,       quantity: 2000, price: 152.40, side: BUY,  tradeDate: 2026-01-09 }
+- { tradeId: T-0006, trader: Bruno Costa, book: RATES-USD,  instrument: US5Y,         quantity:  800, price: 100.05, side: SELL, tradeDate: 2026-01-10 }
+- { tradeId: T-0007, trader: Bruno Costa, book: CREDIT-EUR, instrument: XS-CORP-B,    quantity:  300, price: 102.80, side: BUY,  tradeDate: 2026-01-11 }
+- { tradeId: T-0008, trader: Bruno Costa, book: CREDIT-EUR, instrument: XS-CORP-C,    quantity:  400, price:  97.60, side: SELL, tradeDate: 2026-01-12 }
+- { tradeId: T-0009, trader: Bruno Costa, book: CREDIT-EUR, instrument: XS-FIN-A,     quantity:  250, price: 104.10, side: BUY,  tradeDate: 2026-01-13 }
+- { tradeId: T-0010, trader: Bruno Costa, book: FX-ASIA,    instrument: EURJPY,       quantity: 1500, price: 164.20, side: SELL, tradeDate: 2026-01-14 }
+- { tradeId: T-0011, trader: Priya Nair,  book: FX-ASIA,    instrument: AUDJPY,       quantity: 1000, price:  98.55, side: BUY,  tradeDate: 2026-01-15 }
+- { tradeId: T-0012, trader: Priya Nair,  book: FX-ASIA,    instrument: USDJPY,       quantity: 2500, price: 152.70, side: SELL, tradeDate: 2026-01-16 }
+- { tradeId: T-0013, trader: Priya Nair,  book: FX-ASIA,    instrument: USDKRW,       quantity: 5000, price:  1340.50, side: BUY, tradeDate: 2026-01-17 }
+- { tradeId: T-0014, trader: Priya Nair,  book: RATES-USD,  instrument: US10Y,        quantity:  600, price: 101.80, side: SELL, tradeDate: 2026-01-18 }
+- { tradeId: T-0015, trader: Priya Nair,  book: CREDIT-EUR, instrument: XS-SOV-A,     quantity:  700, price:  95.30, side: BUY,  tradeDate: 2026-01-19 }
+- { tradeId: T-0016, trader: Alice Chen,  book: RATES-USD,  instrument: US10Y,        quantity: 1200, price: 101.55, side: BUY,  tradeDate: 2026-01-20 }
+- { tradeId: T-0017, trader: Alice Chen,  book: CREDIT-EUR, instrument: XS-CORP-A,    quantity:  100, price:  99.10, side: SELL, tradeDate: 2026-01-21 }
+- { tradeId: T-0018, trader: Alice Chen,  book: FX-ASIA,    instrument: USDJPY,       quantity: 1800, price: 152.35, side: SELL, tradeDate: 2026-01-22 }
+- { tradeId: T-0019, trader: Bruno Costa, book: RATES-USD,  instrument: US2Y,         quantity:  300, price: 100.20, side: BUY,  tradeDate: 2026-01-23 }
+- { tradeId: T-0020, trader: Bruno Costa, book: CREDIT-EUR, instrument: XS-CORP-A,    quantity:  450, price:  99.40, side: BUY,  tradeDate: 2026-01-24 }
+- { tradeId: T-0021, trader: Bruno Costa, book: FX-ASIA,    instrument: EURJPY,       quantity: 1100, price: 164.05, side: BUY,  tradeDate: 2026-01-25 }
+- { tradeId: T-0022, trader: Priya Nair,  book: FX-ASIA,    instrument: USDKRW,       quantity: 4000, price:  1339.80, side: SELL, tradeDate: 2026-01-26 }
+- { tradeId: T-0023, trader: Priya Nair,  book: RATES-USD,  instrument: US5Y,         quantity:  900, price: 100.30, side: BUY,  tradeDate: 2026-01-27 }
+- { tradeId: T-0024, trader: Priya Nair,  book: CREDIT-EUR, instrument: XS-FIN-A,     quantity:  350, price: 103.90, side: SELL, tradeDate: 2026-01-28 }
+- { tradeId: T-0025, trader: Alice Chen,  book: RATES-USD,  instrument: US30Y,        quantity:  150, price:  98.50, side: SELL, tradeDate: 2026-01-29 }
+- { tradeId: T-0026, trader: Alice Chen,  book: CREDIT-EUR, instrument: XS-CORP-B,    quantity:  500, price: 102.60, side: BUY,  tradeDate: 2026-01-30 }
+- { tradeId: T-0027, trader: Bruno Costa, book: RATES-USD,  instrument: US10Y,        quantity:  700, price: 101.70, side: BUY,  tradeDate: 2026-02-02 }
+- { tradeId: T-0028, trader: Bruno Costa, book: FX-ASIA,    instrument: AUDJPY,       quantity:  800, price:  98.40, side: SELL, tradeDate: 2026-02-03 }
+- { tradeId: T-0029, trader: Priya Nair,  book: CREDIT-EUR, instrument: XS-SOV-A,     quantity:  600, price:  95.60, side: SELL, tradeDate: 2026-02-04 }
+- { tradeId: T-0030, trader: Priya Nair,  book: FX-ASIA,    instrument: USDJPY,       quantity: 3000, price: 152.90, side: BUY,  tradeDate: 2026-02-05 }
